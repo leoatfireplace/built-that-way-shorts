@@ -1,0 +1,517 @@
+{
+ "title": "Why are manhole covers round?",
+ "format": "9:16",
+ "look": "night",
+ "floor": false,
+ "sources": [
+  "https://www.sciencenews.org/article/rolling-reuleaux",
+  "https://www.mentalfloss.com/transportation/roads/why-are-manhole-covers-round"
+ ],
+ "object": [
+  {
+   "id": "street",
+   "shape": "plate",
+   "size": [
+    0.5
+   ],
+   "at": [
+    0,
+    0.25,
+    0
+   ],
+   "rot": [
+    -90,
+    0,
+    0
+   ],
+   "color": "grey",
+   "finish": "paper",
+   "points": [
+    [
+     -22,
+     -20
+    ],
+    [
+     22,
+     -20
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     -22,
+     20
+    ]
+   ],
+   "holes": [
+    {
+     "round": 1.42,
+     "at": [
+      -3.2,
+      0
+     ]
+    },
+    {
+     "box": [
+      2.8,
+      2.8
+     ],
+     "at": [
+      3.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shaftR",
+   "shape": "pipe",
+   "size": [
+    1.62,
+    0.2,
+    5
+   ],
+   "at": [
+    -3.2,
+    -2.5,
+    0
+   ],
+   "color": "brown",
+   "finish": "paper"
+  },
+  {
+   "id": "shaftS",
+   "shape": "box",
+   "size": [
+    3.2,
+    5,
+    0.2
+   ],
+   "at": [
+    3.2,
+    -2.5,
+    -1.5
+   ],
+   "color": "brown",
+   "finish": "paper",
+   "round": 0.01
+  },
+  {
+   "id": "shaftL",
+   "shape": "box",
+   "size": [
+    0.2,
+    5,
+    3.2
+   ],
+   "at": [
+    1.7,
+    -2.5,
+    0
+   ],
+   "color": "brown",
+   "finish": "paper",
+   "round": 0.01
+  },
+  {
+   "id": "shaftT",
+   "shape": "box",
+   "size": [
+    0.2,
+    5,
+    3.2
+   ],
+   "at": [
+    4.7,
+    -2.5,
+    0
+   ],
+   "color": "brown",
+   "finish": "paper",
+   "round": 0.01
+  },
+  {
+   "id": "round",
+   "shape": "cylinder",
+   "size": [
+    1.55,
+    1.55,
+    0.2
+   ],
+   "at": [
+    -3.2,
+    0.61,
+    0
+   ],
+   "color": "orange",
+   "finish": "metal"
+  },
+  {
+   "id": "ribs",
+   "shape": "ring",
+   "size": [
+    1.05,
+    0.13
+   ],
+   "at": [
+    -3.2,
+    0.61,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "gold",
+   "finish": "metal",
+   "label": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "bar",
+   "shape": "box",
+   "size": [
+    2.0,
+    0.26,
+    0.28
+   ],
+   "at": [
+    -3.2,
+    0.61,
+    0
+   ],
+   "color": "gold",
+   "finish": "metal",
+   "round": 0.05
+  },
+  {
+   "id": "square",
+   "shape": "box",
+   "size": [
+    3.05,
+    0.2,
+    3.05
+   ],
+   "at": [
+    3.2,
+    0.61,
+    0
+   ],
+   "color": "blue",
+   "finish": "metal",
+   "round": 0.02
+  },
+  {
+   "id": "man",
+   "shape": "person",
+   "size": [
+    3.1
+   ],
+   "at": [
+    0,
+    0.5,
+    -2.6
+   ],
+   "color": "yellow"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Almost every manhole cover is a circle. A square one could hurt somebody.",
+   "cam": {
+    "az": 24,
+    "el": 40,
+    "dist": 23,
+    "look": [
+     0,
+     0.6,
+     0
+    ],
+    "orbit": 3
+   }
+  },
+  {
+   "say": "Here is a square cover on a square hole. Lying flat, it looks perfectly safe.",
+   "cam": {
+    "az": 18,
+    "el": 38,
+    "dist": 11,
+    "look": [
+     3.2,
+     0.5,
+     0
+    ]
+   },
+   "ghost": [
+    "man"
+   ],
+   "label": {
+    "square": "Square"
+   }
+  },
+  {
+   "say": "But a square is longer from corner to corner. Stand it up, turn it, and it drops straight in.",
+   "cam": {
+    "az": 10,
+    "el": 34,
+    "dist": 13,
+    "look": [
+     3.2,
+     0.6,
+     0
+    ]
+   },
+   "move": {
+    "square": [
+     0,
+     2.4,
+     0
+    ]
+   },
+   "tilt": {
+    "square": [
+     90,
+     0,
+     45
+    ]
+   },
+   "verdict": "no",
+   "fall": {
+    "square": {
+     "to": [
+      0,
+      -3.4,
+      0
+     ],
+     "tilt": [
+      90,
+      0,
+      45
+     ],
+     "when": 0.62
+    }
+   }
+  },
+  {
+   "say": "Now try the round one. Stand it up. Turn it any way you like.",
+   "cam": {
+    "az": -14,
+    "el": 26,
+    "dist": 11,
+    "look": [
+     -3.2,
+     1,
+     0
+    ]
+   },
+   "move": {
+    "round": [
+     0,
+     1.62,
+     0
+    ],
+    "ribs": [
+     0,
+     1.62,
+     0
+    ],
+    "bar": [
+     0,
+     1.62,
+     0
+    ]
+   },
+   "tilt": {
+    "round": [
+     90,
+     0,
+     0
+    ],
+    "ribs": [
+     90,
+     0,
+     0
+    ],
+    "bar": [
+     90,
+     0,
+     0
+    ]
+   },
+   "turn": {
+    "round": {
+     "axis": "z",
+     "speed": 80
+    },
+    "ribs": {
+     "axis": "z",
+     "speed": 80
+    },
+    "bar": {
+     "axis": "z",
+     "speed": 80
+    }
+   },
+   "label": {
+    "round": "Round"
+   }
+  },
+  {
+   "say": "A circle is the same width in every direction, always a bit wider than its hole. It can't fall in.",
+   "cam": {
+    "az": 0,
+    "el": 40,
+    "dist": 9.5,
+    "look": [
+     -3.2,
+     0.7,
+     0
+    ]
+   },
+   "force": [
+    {
+     "from": [
+      -3.2,
+      0.9,
+      0
+     ],
+     "to": [
+      -1.55,
+      0.9,
+      0
+     ],
+     "color": "red"
+    },
+    {
+     "from": [
+      -3.2,
+      0.9,
+      0
+     ],
+     "to": [
+      -4.85,
+      0.9,
+      0
+     ],
+     "color": "red"
+    },
+    {
+     "from": [
+      -3.2,
+      0.9,
+      0
+     ],
+     "to": [
+      -3.2,
+      0.9,
+      -1.65
+     ],
+     "color": "red"
+    },
+    {
+     "from": [
+      -3.2,
+      0.9,
+      0
+     ],
+     "to": [
+      -3.2,
+      0.9,
+      1.65
+     ],
+     "color": "red"
+    }
+   ],
+   "move": {
+    "round": [
+     0,
+     0,
+     0
+    ],
+    "ribs": [
+     0,
+     0,
+     0
+    ],
+    "bar": [
+     0,
+     0,
+     0
+    ]
+   },
+   "tilt": {
+    "round": [
+     0,
+     0,
+     0
+    ],
+    "ribs": [
+     0,
+     0,
+     0
+    ],
+    "bar": [
+     0,
+     0,
+     0
+    ]
+   },
+   "verdict": "yes"
+  },
+  {
+   "say": "And it rolls, so one worker can move it. That's why it's built that way.",
+   "cam": {
+    "az": 20,
+    "el": 26,
+    "dist": 17,
+    "look": [
+     1.2,
+     0.8,
+     0.6
+    ]
+   },
+   "solid": [
+    "man"
+   ],
+   "move": {
+    "round": [
+     6.6,
+     1.47,
+     3.6
+    ],
+    "ribs": [
+     6.6,
+     1.47,
+     3.6
+    ],
+    "bar": [
+     6.6,
+     1.47,
+     3.6
+    ]
+   },
+   "tilt": {
+    "round": [
+     90,
+     240,
+     0
+    ],
+    "ribs": [
+     90,
+     240,
+     0
+    ],
+    "bar": [
+     90,
+     240,
+     0
+    ]
+   }
+  }
+ ]
+}
